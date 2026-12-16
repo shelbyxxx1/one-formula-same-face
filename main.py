@@ -1,7 +1,7 @@
 import os
 
 FORMULA = """SAME FACE, EVERY SCENE
-FACE LOCK (paste verbatim, never reword): Mara Voss, 38, almond brown eyes, slate-gray scar through left brow to temple, cropped black pixie cut, silver ring in left nostril, thin lips, high cheekbones, pale skin, freckles across nose.
+FACE LOCK (verbatim, never reword): Mara Voss, 38, almond brown eyes, slate scar through left brow to temple, cropped black pixie, silver ring left nostril, thin lips, high cheekbones, pale freckled skin.
 STYLE+LIGHT LOCK: neo-noir teal/crimson/bone-white only; 50mm f/1.8 shallow depth; cool 3200K rim light upper right 45 degrees, warm amber fill lower left; high contrast, fine grain.
 TEMPLATE: [FACE LOCK]+[STYLE+LIGHT LOCK], [POSE: three-quarter turn, eyes to camera], [WARDROBE: charcoal trench, silver buckles], [CAMERA: eye-level 50mm], [SCENE: rain-slick street, night]. Change only slots.
 MARA x3: A) neon sign, trench closed, rain street. B) diner booth, crimson blouse, trench open, teal seats. C) rooftop dawn, bone turtleneck, walking to camera. Scar, ring, pixie, rim light identical.
